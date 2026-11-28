@@ -30,6 +30,7 @@
 
   <!-- Machine-readable summary for AI agents and LLM crawlers -->
   <link rel="alternate" type="text/markdown" href="https://linkvaultai.com/llms.txt" title="Link Vault summary for AI agents">
+  <link rel="alternate" type="text/plain" href="https://linkvaultai.com/llms-full.txt" title="Link Vault full reference and guides for AI agents">
 
   <!-- ── Icons ── -->
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -99,7 +100,7 @@
         "isPartOf": { "@id": "https://linkvaultai.com/#website" },
         "about": { "@id": "https://linkvaultai.com/#app" },
         "primaryImageOfPage": "https://linkvaultai.com/og-image.png",
-        "dateModified": "2026-10-31"
+        "dateModified": "2026-11-28"
       },
       {
         "@type": "MobileApplication",
@@ -456,6 +457,17 @@
     @keyframes pullout { from { opacity: 0; transform: translateY(-8px); } }
     @media (max-width: 900px) { .faq { padding: 24px 16px 80px; } details p { padding-left: 20px; } }
 
+    /* ───────────── Guides (blog teaser) ───────────── */
+    .guides { padding: 0 var(--pad) 120px; }
+    .guides h2 { font-size: clamp(42px, 5vw, 76px); }
+    .guide-list { margin-top: 36px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .guide-list a { display: block; height: 100%; padding: 18px 20px; border: 2.5px solid var(--ink); border-radius: 14px; background: var(--card); box-shadow: 4px 4px 0 var(--ink); text-decoration: none; transition: transform .2s, box-shadow .2s; }
+    .guide-list a:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--orange); }
+    .guide-list .kicker { font-size: 11px; color: var(--muted); }
+    .guide-list b { display: block; margin-top: 10px; font: 800 22px/1.1 var(--display); font-stretch: 82%; }
+    .guides .all { display: inline-block; margin-top: 28px; font: 700 17px/1 var(--display); text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    @media (max-width: 900px) { .guides { padding: 0 16px 80px; } .guide-list { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
+
     /* ───────────── Final: the QR lives in the vault dial ───────────── */
     .final { padding: 110px var(--pad) 120px; text-align: center; overflow: hidden; }
     .final h2 { font-size: clamp(48px, 7vw, 120px); max-width: 12ch; margin: 18px auto 0; }
@@ -775,6 +787,21 @@
       </div>
     </section>
 
+    <!-- ───────────────────── Guides ───────────────────── -->
+    <section class="guides" aria-labelledby="guides-title">
+      <p class="kicker">Guides</p>
+      <h2 id="guides-title" class="display" style="margin-top:14px">Save smarter.</h2>
+      <ul class="guide-list">
+        <li><a href="/blog/pocket-alternative/"><span class="kicker">Read-it-later</span><b>The best Pocket alternatives in 2026</b></a></li>
+        <li><a href="/blog/best-bookmark-manager-app/"><span class="kicker">Buyer's guide</span><b>The best bookmark manager apps for iPhone, Mac &amp; Android</b></a></li>
+        <li><a href="/blog/organize-saved-instagram-reels-tiktok/"><span class="kicker">How-to</span><b>Organize saved Instagram Reels and TikToks</b></a></li>
+        <li><a href="/blog/sync-bookmarks-across-devices/"><span class="kicker">How-to</span><b>Sync bookmarks between iPhone, Android, Mac &amp; Windows</b></a></li>
+        <li><a href="/blog/private-bookmarks-face-id/"><span class="kicker">Privacy</span><b>Lock private bookmarks with Face ID</b></a></li>
+        <li><a href="/blog/too-many-tabs-open/"><span class="kicker">Productivity</span><b>Too many tabs open? A 10-minute fix</b></a></li>
+      </ul>
+      <a class="all" href="/blog/">All guides</a>
+    </section>
+
     <!-- ───────────────────── Final: open your vault ───────────────────── -->
     <section class="final dark" id="download" aria-labelledby="download-title">
       <p class="kicker">Free download</p>
@@ -810,6 +837,7 @@
     <span>© 2026 Link Vault, formerly Link App. App names mentioned are trademarks of their owners.</span>
     <nav aria-label="Footer">
       <ul>
+        <li><a href="/blog/">Guides</a></li>
         <li><a href="https://apps.apple.com/us/app/link-app-save-your-links/id6467019637" rel="noopener">App Store</a></li>
         <li><a href="https://play.google.com/store/apps/details?id=one.linkapp" rel="noopener">Google Play</a></li>
         <li><a href="https://chromewebstore.google.com/detail/link-app/oadmhejlejldcnjcmlgpfabhjeopnkpj" rel="noopener">Extension</a></li>
