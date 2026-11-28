@@ -222,6 +222,9 @@
     .brand svg { width: 34px; height: 34px; }
     .top-cta { font: 700 15px/1 var(--display); text-decoration: none; padding: 11px 16px; border: 2px solid var(--ink); border-radius: 12px; background: var(--card); box-shadow: 3px 3px 0 var(--ink); transition: transform .15s, box-shadow .15s; }
     .top-cta:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+    .top-nav { display: flex; align-items: center; gap: 12px; }
+    .top-link { font: 700 15px/1 var(--display); text-decoration: none; padding: 11px 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--paper); }
+    .top-link:hover { background: var(--card); text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 
     .hero-copy { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: center; padding: 120px 32px 64px var(--pad); }
     .tag { align-self: flex-start; display: inline-block; padding: 7px 12px; border: 2px solid var(--ink); border-radius: 8px; background: var(--card); font: 700 12px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; transform: rotate(-2deg); box-shadow: 3px 3px 0 var(--ink); text-decoration: none; }
@@ -547,8 +550,11 @@
     <section class="hero" aria-labelledby="hero-title">
       <header class="top">
         <a class="brand" href="#main" aria-label="Link Vault home"><svg aria-hidden="true"><use href="#mini-vault"/></svg>Link Vault</a>
-        <a class="top-cta dl-desktop" href="#download" data-cta="header-desktop">Get the app</a>
-        <a class="top-cta dl-mobile" href="https://tomylink.co/dl/linkapp" data-cta="header-mobile">Download</a>
+        <nav class="top-nav" aria-label="Main">
+          <a class="top-link" href="/blog/">Guides</a>
+          <a class="top-cta dl-desktop" href="#download" data-cta="header-desktop">Get the app</a>
+          <a class="top-cta dl-mobile" href="https://tomylink.co/dl/linkapp" data-cta="header-mobile">Download</a>
+        </nav>
       </header>
 
       <div class="hero-copy">
